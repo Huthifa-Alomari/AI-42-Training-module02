@@ -1,0 +1,26 @@
+FRACTIONS
+
+WHAT IS A FRACTION?
+A fraction is a part of something that is cut into EQUAL pieces.
+In 3/8:
+- the bottom number (8) tells how many equal pieces the whole thing is cut into;
+- the top number (3) tells how many pieces you take.
+So 3/8 means "3 pieces out of 8".
+
+AN EVERYDAY EXAMPLE
+A pizza is cut into 8 equal slices. You eat 3 slices.
+You ate 3/8 of the pizza. Your little brother eats 1 slice: he ate 1/8.
+Together you ate 4/8, which is the same as half the pizza: 4/8 = 1/2!
+
+   [ X ][ X ][ X ][ B ][   ][   ][   ][   ]
+   X = your slices (3/8)   B = your brother's slice (1/8)
+
+REMEMBER
+- The pieces must always be the SAME size.
+- Bottom number = number of pieces in the whole. Top number = pieces you take.
+- The more pieces you cut, the smaller each piece: 1/8 is smaller than 1/3.
+- Some fractions are the same amount: 1/2 = 2/4 = 4/8.
+- To compare two fractions, cut both into the same number of pieces:
+  2/3 = 10/15 and 3/5 = 9/15, so 2/3 is bigger.
+- To find a fraction of a number, divide by the bottom number: 1/4 of 12 = 12 ÷ 4 = 3.
+- To add fractions, the pieces must be the same size: 1/2 + 1/4 = 2/4 + 1/4 = 3/4.

@@ -1,0 +1,59 @@
+1. SPENDING BY CATEGORY
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|-----------|--------------|--------------|------------|-------|
+| Housing (rent, parking, electricity) | 2,205.40 | 2,212.10 | 2,198.60 | 6,616.10 |
+| Food (supermarket, market) | 570.95 | 847.60 | 578.60 | 1,997.15 |
+| Transport (transport pass, fuel) | 164.40 | 208.80 | 164.40 | 537.60 |
+| Subscriptions (telecom, streaming, music, fitness, Galactic Prime) | 165.97 | 165.97 | 198.96 | 530.90 |
+| Insurance (home, home contents, spacecar) | 134.00 | 134.00 | 134.00 | 402.00 |
+| Leisure (cinema, restaurants, water park, bookshop) | 232.00 | 102.90 | 72.00 | 406.90 |
+| Children & school (holiday club, canteen, school supplies) | 0.00 | 240.00 | 197.60 | 437.60 |
+| Health (pharmacy) | 23.80 | 0.00 | 15.40 | 39.20 |
+| Moving (boxes) | 0.00 | 0.00 | 54.90 | 54.90 |
+| Total | 3,496.52 | 3,911.37 | 3,614.46 | 11,022.35 |
+
+Amounts in €. Income (2 salaries) is not included: €6,000 per month, €18,000 over 3 months.
+Check done by hand in a spreadsheet: 6,616.10 + 1,997.15 + 537.60 + 530.90 + 402.00 + 406.90 + 437.60 + 39.20 + 54.90 = 11,022.35.
+
+2. ANOMALIES
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------|---------|
+| Day 12, every month | DD STREAMGALAXY (twice) | 12.99 + 12.99 (last month: 15.99 + 12.99) | The same streaming subscription is paid twice every month: probably two accounts for one household. |
+| Day 12, last month | DD STREAMGALAXY | 15.99 | One of the two StreamGalaxy debits went up from 12.99 to 15.99 (+3.00) without warning. |
+| Day 14, 2 months ago | CARD HYPERION SUPERMARKET (twice) | 132.40 + 132.40 | Same shop, same day, same amount: probably a double card payment. Ask the bank / shop for a refund. |
+| Days 7 and 8, every month | DD VOGON INSURANCE HOME + DD TOWEL INSURANCE HOME CONTENTS | 42.00 + 38.00 | Two home insurances for the same flat: the home contents are probably covered twice. |
+| Day 14, last month | DD GALACTIC PRIME MONTHLY SUBSCRIPTION | 29.99 | New subscription that did not exist before: maybe a free trial that became paid. To check. |
+| Day 27, 2 months ago | CARD FUEL ORBITAL STATION 7 | 112.80 | Fuel is usually 68.40; this is 44.40 more than usual. Check the receipt. |
+
+3. SAVINGS
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|----------------------|
+| Cancel the second StreamGalaxy subscription (the one at 15.99) | 15.99 × 12 | 191.88 |
+| Cancel the duplicate home contents insurance (after checking the Vogon home insurance covers contents) | 38.00 × 12 | 456.00 |
+| Cancel Galactic Prime if nobody uses it | 29.99 × 12 | 359.88 |
+| Total | 191.88 + 456.00 + 359.88 | 1,007.76 |
+
+Also: claim back the double supermarket payment (one-off gain of €132.40).
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item | Monthly amount (€) | Comment |
+|-----------|--------------------|---------|
+| Rent | 1,650 | Including charges (was 2,050 in Light City: −400 per month) |
+| Electricity | 95 | Average of the last 3 months (95.37); not included in "charges" |
+| Food | 620 | 3-month average without the double payment: (1,997.15 − 132.40) ÷ 3 = 621.58 |
+| Fuel | 83 | 3-month average (249.60 ÷ 3 = 83.20) |
+| Public transport | 96 | Estimate: same as the Light City pass x2, to confirm with Magrathea prices |
+| Telecom (broadband + 2 phone plans) | 85 | 35 + 50, to check that SubEtha Telecom works on Magrathea |
+| Streaming + music | 23 | One StreamGalaxy (12.99) + Babel Music Family (9.99) |
+| Insurance | 96 | One home insurance (42) + spacecar (54); new home contract needed on Magrathea |
+| Children & school | 110 | Estimate based on the Light City school canteen (110) |
+| Leisure | 135 | 3-month average (406.90 ÷ 3 = 135.63) |
+| Health | 13 | 3-month average (39.20 ÷ 3 = 13.07) |
+| Total | 3,006 | Exact: 3,005.98 |
+
+Removed because they only make sense in Light City: Light City Residence parking (60), Light City transport pass
+(replaced by a Magrathea estimate), Zaphod Fitness Club Light City (45). Also removed: the duplicate StreamGalaxy,
+the duplicate home contents insurance and Galactic Prime (see savings).
+Compared with an average of 3,674 per month over the last 3 months (11,022.35 ÷ 3), the household should spend
+about 668 less per month on Magrathea. Warning: the partner's salary (Kuiper Stellar Transport, 2,600) stops with
+the move, so with only one salary (3,400) the budget is tight until the partner finds a new job.

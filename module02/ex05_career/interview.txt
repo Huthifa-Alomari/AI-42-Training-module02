@@ -1,0 +1,27 @@
+QUESTION 1
+Recruiter: Thank you for coming. To start, can you tell me about your current role and why you are interested in this position?
+Candidate: I've been warehouse manager at Kuiper Stellar Transport for 5 years. I manage a 3,000 m² warehouse and a team of 8, and I organise deliveries to 4 planets. We are moving to Magrathea, and your job is the natural next step for me: less focused on one warehouse, more on coordinating flows between workshops, suppliers and carriers.
+
+QUESTION 2
+Recruiter: This role manages a team of 5 order pickers. Can you give me an example of a difficult situation you had with your team, and how you handled it?
+Candidate: During a peak season, two people were off sick and the team was tired and making mistakes. I reorganised the shifts, I took some picking myself, and I paired new starters with experienced colleagues. I also explained clearly what our priorities were each morning. We delivered on time, and errors went back down the following week.
+
+QUESTION 3
+Recruiter: You mention that inventory errors went down by 30%. How did you achieve that?
+Candidate: We rolled out new stock-tracking software. I organised the training for the team, ran a full inventory before the switch so we started with clean data, and checked the error reports every week for the first months. Once people trusted the tool, the errors went down by 30%.
+
+QUESTION 4
+Recruiter: Many of our suppliers are Vogons, and the job asks for GalactiLean certification. Where are you on these two points?
+Candidate: I speak basic Vogon, enough for simple exchanges, and I'm ready to take lessons to improve. I don't have the GalactiLean certification yet. I already apply some of its ideas in practice, like reducing errors and wasted time, and I would be happy to get certified in my first year if you can support it.
+
+QUESTION 5
+Recruiter: How would you handle a carrier who is regularly late?
+Candidate: First, I would measure the delays precisely, with dates and impact, so the discussion is based on facts. Then I would meet the carrier to understand the cause and agree on an action plan with clear targets. I negotiate with 3 carriers today, so I know it's important to keep a good relationship. If nothing improves, I would look at alternative carriers.
+
+RECRUITER'S FEEDBACK
+- Strengths:
+1. Concrete, measurable results (team of 8, 4 planets, 30% fewer inventory errors) that match the job's missions well.
+2. Honest and positive answer about the missing GalactiLean certification and the basic Vogon, with a clear plan to improve.
+- Areas for improvement:
+1. Prepare figures about lead times and carrier performance (for example, % of on-time deliveries), because the job is about performance indicators.
+2. Ask the recruiter questions at the end (team, tools, first objectives) to show more interest in Magrathea Planet Works.
